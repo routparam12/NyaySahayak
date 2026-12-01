@@ -1,0 +1,17 @@
+export const INDIAN_STATES = [
+  { code: 'DL', en: 'Delhi (NCT)', hi: 'दिल्ली (एनसीटी)' },
+  { code: 'MH', en: 'Maharashtra', hi: 'महाराष्ट्र' },
+  { code: 'KA', en: 'Karnataka', hi: 'कर्नाटक' },
+  { code: 'UP', en: 'Uttar Pradesh', hi: 'उत्तर प्रदेश' },
+  { code: 'TN', en: 'Tamil Nadu', hi: 'तमिलनाडु' },
+  { code: 'HR', en: 'Haryana', hi: 'हरियाणा' },
+  { code: 'GJ', en: 'Gujarat', hi: 'गुजरात' },
+  { code: 'RJ', en: 'Rajasthan', hi: 'राजस्थान' },
+  { code: 'WB', en: 'West Bengal', hi: 'पश्चिम बंगाल' },
+  { code: 'TG', en: 'Telangana', hi: 'तेलंगाना' },
+  { code: 'KL', en: 'Kerala', hi: 'केरल' },
+  { code: 'PB', en: 'Punjab', hi: 'पंजाब' },
+  { code: 'MP', en: 'Madhya Pradesh', hi: 'मध्य प्रदेश' },
+  { code: 'BR', en: 'Bihar', hi: 'बिहार' },
+  { code: 'OTHER', en: 'Other State / Union Territory', hi: 'अन्य राज्य / केंद्र शासित प्रदेश' },
+] as const;

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#1E3A8A"/>
+  <rect x="36" y="36" width="440" height="440" rx="72" stroke="#93C5FD" stroke-opacity="0.25" stroke-width="4"/>
+  <!-- Balance beam & pillar representing NyaySahayak -->
+  <path d="M256 112V372" stroke="#F9F9FB" stroke-width="22" stroke-linecap="round"/>
+  <path d="M180 380H332" stroke="#F9F9FB" stroke-width="22" stroke-linecap="round"/>
+  <path d="M144 168H368" stroke="#D97706" stroke-width="20" stroke-linecap="round"/>
+  <path d="M144 168L112 268H176L144 168Z" stroke="#F9F9FB" stroke-width="14" stroke-linejoin="round" fill="#F9F9FB" fill-opacity="0.15"/>
+  <path d="M368 168L336 268H400L368 168Z" stroke="#F9F9FB" stroke-width="14" stroke-linejoin="round" fill="#F9F9FB" fill-opacity="0.15"/>
+  <circle cx="256" cy="116" r="18" fill="#D97706"/>
+</svg>

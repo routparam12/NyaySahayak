@@ -1,0 +1,146 @@
+{
+  "nav": {
+    "home": "Home",
+    "noticeCheck": "Notice Check",
+    "helpAid": "Free Legal Aid",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "talkToLawyer": "Talk to a lawyer"
+  },
+  "banner": {
+    "dismiss": "Dismiss notice",
+    "installApp": "Install App",
+    "installIOS": "Install on iOS",
+    "offlineMode": "Offline Mode — Rights cards & checklists work without internet."
+  },
+  "entry": {
+    "kicker": "A Nyayflow Partner Initiative · Plain-language legal information",
+    "headline": "What do you need help with?",
+    "subheadline": "Answer a few plain questions to know your rights, urgent deadlines, and prepare simple paperwork — with zero account sign-up.",
+    "urgentToggleLabel": "Is this happening right now?",
+    "urgentToggleHint": "Turn on if you are stopped on the road or at a police station right now to jump straight to urgent guidance.",
+    "chooseSituation": "Choose your situation",
+    "somethingElseTitle": "Something else",
+    "somethingElseDesc": "Not listed above? Tell us briefly or access free government legal aid.",
+    "freeTextLabel": "Or tell us in your own words",
+    "freeTextPlaceholder": "e.g., Traffic police seized my scooter in Pune for no PUC, or I received a court SMS...",
+    "freeTextSubmit": "Find the right help",
+    "freeTextAnalyzing": "Understanding your situation...",
+    "voiceStart": "Speak",
+    "voiceListening": "Listening...",
+    "voiceUnsupported": "Voice typing is not supported in this browser; please type below.",
+    "comingSoonHeading": "Coming soon modules",
+    "comingSoonTag": "Coming soon",
+    "lowConfidenceTitle": "Did you mean one of these?",
+    "lowConfidenceSubtitle": "Pick the closest option so we ask only relevant questions."
+  },
+  "flow": {
+    "stepOf": "Question {current} of {total}",
+    "back": "Back",
+    "next": "Continue",
+    "skip": "Skip optional question",
+    "seeResult": "See my rights & next steps",
+    "selectState": "Select State / UT",
+    "optional": "Optional",
+    "proctorClarifyTitle": "Quick double-check",
+    "proctorClarifyDismiss": "Keep my current answer"
+  },
+  "result": {
+    "severity": {
+      "GREEN": "Minor Situation · Self-Serve Steps",
+      "AMBER": "Guided Action · Advocate Review Recommended",
+      "RED": "Urgent Situation · Stop Self-Serve & Call a Lawyer"
+    },
+    "alertFamilyBtn": "Alert my family (WhatsApp)",
+    "talkLawyerBtn": "Talk to a lawyer / Free legal aid",
+    "rightsHeading": "Your key rights",
+    "next30Heading": "Do in the next 30 minutes",
+    "doNotHeading": "Do NOT do",
+    "askWritingHeading": "What to ask for in writing",
+    "deadlinesHeading": "Important deadlines",
+    "addCalendar": "Add to calendar (.ics)",
+    "copyReminder": "Copy WhatsApp reminder",
+    "copied": "Copied",
+    "rulesHeading": "Relevant legal provisions & rules",
+    "verifiedBadge": "Verified reference",
+    "unverifiedBadge": "Not yet verified — pending advocate review",
+    "officialLinksHeading": "Official portals & helplines",
+    "documentsHeading": "Documents & Case Brief",
+    "documentsRedNotice": "Self-serve court paperwork is disabled for urgent/RED cases. Download the structured Case Brief below to share with an advocate.",
+    "openDocument": "Preview & Edit",
+    "checklistHeading": "Papers to keep ready / carry",
+    "aiExplainHeading": "Plain-language explanation",
+    "aiExplainRefresh": "Generate explanation",
+    "aiExplainLoading": "Preparing plain-language summary...",
+    "aiExplainOffline": "Showing verified rule-based summary (AI explainer unavailable offline or disabled).",
+    "reviewedMeta": "Last reviewed: {date} · Reviewed by {reviewer} · Version {version}",
+    "reportWrong": "Report wrong or unclear info",
+    "reportSent": "Thank you — flagged anonymously for advocate review.",
+    "startOver": "Start a new check"
+  },
+  "documents": {
+    "whatItDoes": "What this document does",
+    "whatToDo": "What you must still do",
+    "stampNote": "Stamp paper / notarisation note",
+    "editFields": "Fill or edit details",
+    "livePreview": "Live document preview",
+    "downloadPdf": "Download PDF",
+    "downloadCaseBrief": "Download Case Brief for Advocate (PDF)",
+    "shareWhatsapp": "Share via WhatsApp",
+    "advocateRequiredBanner": "Advocate Required — This document is executed at a police station or court with a lawyer. Download the Case Brief for Advocate PDF instead.",
+    "backToResult": "Back to guidance"
+  },
+  "notice": {
+    "title": "Notice & Summons Plain-Language Explainer",
+    "privacyBoxTitle": "Privacy Notice (Read Before Upload)",
+    "privacyBoxText": "Your uploaded photo, PDF, or text is processed strictly in memory to explain the document and is never stored on our servers. Mask personal IDs (Aadhaar/PAN) if you prefer.",
+    "uploadLabel": "Upload photo or PDF of the notice",
+    "uploadHint": "JPG, PNG, or PDF up to 5 MB",
+    "pasteLabel": "Or paste the notice text here",
+    "pastePlaceholder": "Paste the text from your summons, SMS, or legal letter...",
+    "analyzeBtn": "Explain this notice",
+    "analyzing": "Reading & explaining your notice...",
+    "disclaimer": "This is an explanation, not legal advice. Verify with an advocate.",
+    "fields": {
+      "documentType": "What kind of document this is",
+      "sender": "Who sent it",
+      "keyDates": "Key dates & deadlines",
+      "asksUserToDo": "What it asks you to do",
+      "ifIgnored": "What happens if ignored",
+      "nextStep": "Recommended next step"
+    }
+  },
+  "help": {
+    "title": "Free Legal Aid & Talk to a Lawyer",
+    "subtitle": "You do not have to face a police stop or court notice alone. Use free government legal aid first, or request an on-call advocate callback.",
+    "freeAidHeading": "Free Legal Aid Options (24x7 / Govt.)",
+    "callNow": "Call {number}",
+    "openWhatsapp": "Open WhatsApp",
+    "visitPortal": "Visit official portal",
+    "callbackHeading": "Request an On-Call Advocate Callback",
+    "callbackDisclaimer": "Submitting this form notifies our partner advocate desk. We do not guarantee response times or representation; for urgent custody matters, call NALSA (15100) or Tele-Law (14454) directly.",
+    "nameLabel": "Your name",
+    "phoneLabel": "Phone number",
+    "cityLabel": "City & State",
+    "briefLabel": "Brief summary (avoid Aadhaar/bank numbers)",
+    "consentLabel": "I consent to share these contact details for an advocate callback (auto-deleted after 7 days).",
+    "submitCallback": "Request callback",
+    "callbackSuccess": "Request submitted. If urgent, please also call Tele-Law 14454 or NALSA 15100."
+  },
+  "somethingElse": {
+    "title": "Tell us briefly what happened",
+    "subtitle": "Do not enter Aadhaar, PAN, bank account numbers, or full names. Your description helps us improve future guides.",
+    "categoryLabel": "Topic area",
+    "descLabel": "Short description (no personal identifiers)",
+    "submit": "See free legal aid options",
+    "loggedNote": "Category logged anonymously without personal details. Here are free legal aid options right now:"
+  },
+  "privacy": {
+    "deleteBtn": "Delete everything now",
+    "deletedConfirm": "All session answers and temporary state have been wiped from this device and server session."
+  },
+  "footer": {
+    "copyright": "NyaySahayak · A Nyayflow Partner Initiative",
+    "deleteAll": "Delete everything"
+  }
+}

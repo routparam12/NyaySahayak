@@ -1,0 +1,6 @@
+{
+  "name": "NyaySahayak",
+  "description": "Instant plain-language legal information and document preparation for everyday situations in India — a Nyayflow partner initiative.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
